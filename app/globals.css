@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply min-h-screen bg-gradient-to-b from-primary-900 via-primary-950 to-black text-white;
+}
+
+.glass {
+  @apply bg-white/10 backdrop-blur-xl shadow-soft border border-white/10;
+}
+
+.scroll-touch {
+  -webkit-overflow-scrolling: touch;
+}
